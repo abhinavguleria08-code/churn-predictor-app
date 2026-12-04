@@ -174,7 +174,7 @@ customer-churn-prediction/
 
 ## Live Demo
 
-https://customer-churn-prediction-project-fugh8cuyctb2f6mltt8vf8.streamlit.app/
+https://churn-predictor-app-nmf4kwnyq8trg8ccfbpzn4.streamlit.app/
 
 ## Author
 
